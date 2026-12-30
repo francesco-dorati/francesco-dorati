@@ -5,8 +5,8 @@
 
 
 🌐  **Website:**  **[francesco-dorati.github.io](https://francesco-dorati.github.io/?ref=github)**  
+📚  [Google Scholar](https://scholar.google.com/citations?user=BHMDVC0AAAAJ)  
 🔗  [LinkedIn](https://www.linkedin.com/in/francesco-dorati/)  
-📧  [E-mail](mailto:fd.francescodorati@gmail.com)  
 
 ---
 
