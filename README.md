@@ -1,18 +1,27 @@
-## 👋 Hello, I’m Francesco
-🎓 Currently completing my degree in **Computer Science and Engineering**, focusing in **robotics**, **autonomous systems** and **AI**.
+## 👋 I’m Francesco Dorati
+🎓  MSc student in **Computer Science and Engineering** at **Politecnico di Milano**  
+🤖  **Research Intern** (Embodied AI) at **Bosch**
 
-🌐  **Portfolio:**  **[francesco-dorati.github.io](https://francesco-dorati.github.io/?ref=github)**
+
+
+🌐  **Website:**  **[francesco-dorati.github.io](https://francesco-dorati.github.io/?ref=github)**  
+🔗  [LinkedIn](https://www.linkedin.com/in/francesco-dorati/)  
+📧  [E-mail](mailto:fd.francescodorati@gmail.com)  
 
 ---
 
-### 🔧 Skills & Interests  
-- 🧠 AI and machine learning
-- 🤖 Robotics and computer vision
-- 🔌 Embedded programming and microcontrollers  
-- 💻 C, C++ and Python development
-  
----
+### 🔧 Research interests
+`Computer Vision` `Multimodal Learning` `Robot Foundation Models` `Embodied AI`
 
-### 📫 Let’s connect  
-I’m open to collaboration and new opportunities!  
-[🔗 LinkedIn](https://www.linkedin.com/in/francesco-dorati/)  |  [📧 E-mail](fd.francescodorati@gmail.com)
+
+### 📄 Publications
+
+- **[Foundation ViTs Can Learn Where to Act](https://openreview.net/forum?id=hKoTp7u2oy)** · *ECCV 2026 Workshop OpenSUN3D*
+
+- **[Dissecting Egocentric Action Pretraining in VLA Models](https://openreview.net/forum?id=7ij5ZhRcIF)** · *NeurIPS 2026 Workshop UniReps*
+
+- **[Beyond Task Success: Post-Training Humanoid Locomotion with Human Preference](https://openreview.net/forum?id=cDvyyhnJcn)** · *NeurIPS 2026 Workshop RoboPAD*
+
+- **[Bayesian Optimization for Learning Nonlinear MPC in Autonomous Agent Navigation](https://arxiv.org/abs/2606.14763)** · *ICRA 2026 Workshop Xplore (Oral)*
+
+- **[Optimizing Initial Path Finding in Informed-RRT\* with a Novel Map-Adaptive Sampling Technique](https://ieeexplore.ieee.org/document/10796871)** · *ROBOT 2024*
